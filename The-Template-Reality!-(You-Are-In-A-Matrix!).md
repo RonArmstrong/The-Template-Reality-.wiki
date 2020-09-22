@@ -10,4 +10,5 @@ What you want in life, what you desire already exists. It exists in a frequency 
 The universe, your God power, responds to emotions and not verbal commands. What are you most passionate about is reflected back to you from the matrix. Become emotionally excited about your desire; hold that feeling, and watch your world change before your eyes!
 
 If you are looking to manipulate the very fabric of reality, the matrix, check out my program, Reality Manifestation: http://www.engineeryourreality.com/ 
+
 Qesankh Maa Kheperu is North America’s leading Kamitic (Egyptian) spiritualist and life coach. For over 20 years he has studied and practiced what was once known as the Egyptian Mystery system of Ausar Auset. https://www.qesankhmaakheperu.com/
